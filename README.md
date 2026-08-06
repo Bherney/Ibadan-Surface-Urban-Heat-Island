@@ -15,7 +15,6 @@ The study retrieves land surface temperature (LST), maps the heat island and its
 ## Repository structure
 
 ```
-manuscript/   The full manuscript (Word and PDF)
 figures/      All figures used in the manuscript, plus the methodology flowchart and dataset panel
 data/         Result tables as CSV (SUHI, hot-spot distribution and area share)
 code/         Analysis code: Earth Engine export and ArcPy/ArcGIS Pro notebook
