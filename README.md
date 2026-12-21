@@ -1,5 +1,7 @@
 # Surface Urban Heat Island of Ibadan, Nigeria (revised analysis, 2024/25 dry season)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25481516.svg)](https://doi.org/10.5281/zenodo.25481516)
+
 Code, derived data and figures for the revised manuscript **"Characterising Surface Urban Heat Island in Ibadan, Nigeria: Hot-Spot Clustering and Relationships With Vegetation and Land Cover"** (Odeleye, Waheeb and Adeyefa; Discover Geoscience, under revision).
 
 The analysis was repeated in full in response to peer review. The files from the original submission (Google Earth Engine and ArcGIS Pro workflow) are kept in `archive/v1_original_submission/`.
@@ -57,6 +59,9 @@ Code is released under the MIT License (see `LICENSE`).
 
 ## Citation
 
-Please cite the archived release of this repository (see `CITATION.cff`; DOI on Zenodo) and the article:
+Please cite the archived release of this repository and the article:
+
+Odeleye, O., Waheeb, T. B., and Adeyefa, A. (2026). Characterising Surface Urban Heat Island in Ibadan, Nigeria: code, derived data and figures (revised analysis) (v2.0.0). Zenodo. https://doi.org/10.5281/zenodo.25481516
+
 
 Odeleye, O., Waheeb, T., and Adeyefa, A. Characterising Surface Urban Heat Island in Ibadan, Nigeria: Hot-Spot Clustering and Relationships With Vegetation and Land Cover. Discover Geoscience (under revision).
