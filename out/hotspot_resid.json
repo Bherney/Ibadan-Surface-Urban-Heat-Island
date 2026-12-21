@@ -1,0 +1,20 @@
+{
+ "isa_first_peak_m": null,
+ "main": {
+  "cell_m": 90,
+  "band_m": 130,
+  "neighbours_full": 9,
+  "fdr": true,
+  "extent": "urban+10 km",
+  "hot_99": 13.67,
+  "hot_95": 4.45,
+  "hot_90": 2.69,
+  "cold_90": 4.55,
+  "cold_95": 7.14,
+  "cold_99": 10.32,
+  "not_sig": 57.2,
+  "hot_all": 20.8,
+  "cold_all": 22.01,
+  "hot99_km2": 378.7
+ }
+}

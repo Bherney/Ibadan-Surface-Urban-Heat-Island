@@ -1,0 +1,92 @@
+{
+ "n_270m": 37721,
+ "ndvi_only": {
+  "ols": {
+   "coef": {
+    "const": 45.904,
+    "NDVI": -21.496
+   },
+   "r2": 0.778,
+   "resid_moran": 0.835,
+   "LM_error": 104046.1,
+   "LM_lag": 63233.3
+  },
+  "sem": {
+   "coef": {
+    "const": 44.463,
+    "NDVI": -18.431,
+    "lambda": 0.952
+   },
+   "pr2": 0.778,
+   "se": {
+    "const": 0.2,
+    "NDVI": 0.361,
+    "lambda": 0.008
+   },
+   "resid_moran_filtered": 0.012
+  },
+  "lag": {
+   "coef": {
+    "const": 37.377,
+    "NDVI": -17.701,
+    "rho": 0.188
+   },
+   "pr2": 0.844
+  },
+  "ols_std_beta": {
+   "NDVI": -0.882
+  }
+ },
+ "full": {
+  "ols": {
+   "coef": {
+    "const": 42.89,
+    "NDVI": -4.692,
+    "NDBI": 23.216,
+    "built_frac": 1.226,
+    "elevation": -0.018
+   },
+   "r2": 0.905,
+   "resid_moran": 0.79,
+   "LM_error": 93095.8,
+   "LM_lag": 35991.2
+  },
+  "sem": {
+   "coef": {
+    "const": 38.806,
+    "NDVI": -2.603,
+    "NDBI": 21.168,
+    "built_frac": 0.564,
+    "elevation": -0.002,
+    "lambda": 0.949
+   },
+   "pr2": 0.862,
+   "se": {
+    "const": 0.134,
+    "NDVI": 0.221,
+    "NDBI": 0.205,
+    "built_frac": 0.027,
+    "elevation": 0.0,
+    "lambda": 0.002
+   },
+   "resid_moran_filtered": -0.021
+  },
+  "lag": {
+   "coef": {
+    "const": 32.957,
+    "NDVI": -3.156,
+    "NDBI": 19.292,
+    "built_frac": 0.874,
+    "elevation": -0.014,
+    "rho": 0.231
+   },
+   "pr2": 0.939
+  },
+  "ols_std_beta": {
+   "NDVI": -0.192,
+   "NDBI": 0.687,
+   "built_frac": 0.147,
+   "elevation": -0.225
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "N-S": {
+  "centre_0-2km": 43.97,
+  "north_10-20km": 36.01,
+  "south_10-20km": 35.36,
+  "max_1km": 44.49,
+  "max_at_m": -880,
+  "secondary_peaks": [
+   {
+    "dist_m": -9790,
+    "lst_1km": 40.42,
+    "nearest_settlement": "Orile Aro"
+   },
+   {
+    "dist_m": -18970,
+    "lst_1km": 40.38,
+    "nearest_settlement": "Olagunola"
+   },
+   {
+    "dist_m": -16270,
+    "lst_1km": 38.73,
+    "nearest_settlement": "Onilu"
+   },
+   {
+    "dist_m": -15190,
+    "lst_1km": 38.49,
+    "nearest_settlement": "Oluana"
+   }
+  ]
+ },
+ "W-E": {
+  "centre_0-2km": 43.78,
+  "west_10-20km": 36.89,
+  "east_10-20km": 40.29,
+  "max_1km": 44.52,
+  "max_at_m": 5510,
+  "secondary_peaks": [
+   {
+    "dist_m": 8210,
+    "lst_1km": 43.64,
+    "nearest_settlement": "Aroye"
+   },
+   {
+    "dist_m": -8440,
+    "lst_1km": 43.43,
+    "nearest_settlement": "Ologun"
+   },
+   {
+    "dist_m": 12260,
+    "lst_1km": 42.17,
+    "nearest_settlement": "Ojo"
+   },
+   {
+    "dist_m": 14870,
+    "lst_1km": 41.42,
+    "nearest_settlement": "Edun"
+   }
+  ]
+ }
+}

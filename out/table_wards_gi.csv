@@ -1,0 +1,124 @@
+LGA,Ward_Name,area_km2,lst_mean,resid_mean,gi_bin_lst_mean,gi_bin_resid_mean,built_pct,settlements
+IBADAN NORTH,Ward 1,0.53,44.05,2.72,2,3,100.0,Yeosa
+IBADAN S.E.,Ward 1,0.15,43.66,2.66,2,3,100.0,
+IBADAN N.E.,Ward2,0.54,44.02,2.63,2,3,100.0,Bere
+IBADAN N.E.,Ward 7,0.56,43.6,2.21,2,3,100.0,
+IBADAN N.E.,Ward 1,1.82,43.48,2.04,3,3,99.9,"Oja Igbo, Oranyan"
+IBADAN NORTH,Ward 3,2.0,42.69,1.91,2,3,99.41,Yemetu
+IBADAN N.E.,Ward 8,0.74,43.49,2.53,0,2,100.0,
+IBADAN N.E.,Ward4,1.32,43.96,2.49,1,2,99.86,"Aperin, Olorunsogo"
+IBADAN NORTH,Ward 2,1.1,42.54,2.48,2,2,98.49,Oke Aremo
+IBADAN S.E.,Ward 3,0.12,43.83,2.47,2,2,100.0,
+IBADAN S.E.,Ward 7,0.61,43.51,2.44,1,2,100.0,
+IBADAN N.E.,Ward 5,0.51,44.04,2.4,2,2,100.0,Oje
+IBADAN N.W.,Ward 7,0.21,43.99,2.36,1,2,100.0,
+IBADAN S.W.,Ward 1,0.28,44.16,2.3,2,2,100.0,
+IBADAN S.W.,Ward 4,0.67,44.32,2.29,2,2,100.0,Oke-Ado
+IBADAN N.W.,Ward 3,0.53,44.33,2.28,2,2,100.0,"Idikan, Oke-Are"
+IBADAN N.E,Ward 9,1.95,43.09,2.26,2,2,94.56,Agugu
+IBADAN NORTH,Ward 6,0.37,42.71,2.23,1,2,100.0,Mokola
+IBADAN N.W.,Ward 9,3.33,41.3,2.23,1,2,84.31,"Golf Course, Onireke, Sabo"
+IBADAN NORTH,Ward 9,0.87,41.32,2.21,0,2,82.61,Premier Hotel
+IBADAN N.W.,Ward 2,0.1,43.92,2.21,1,2,100.0,
+IBADAN N.W.,Ward 1,0.11,43.4,2.21,2,2,100.0,
+IBADAN N.E.,Ward 10,2.42,42.59,2.16,2,2,98.35,"Abayomi, Agodi Gate, Agodi Prision, Motala"
+IBADAN N.W.,Ward 4,0.41,44.11,2.15,2,2,100.0,
+IBADAN NORTH,Ward 7,1.9,42.72,2.15,0,2,97.48,"Oke-Itunu, Oremeji"
+IBADAN S.E.,Ward 6,0.55,43.84,2.14,2,2,100.0,
+IBADAN N.W.,Ward 5,0.19,43.57,2.11,1,2,100.0,Ekotedo
+IBADAN N.E.,Ward 3,0.31,43.45,2.1,2,2,100.0,
+IBADAN NORTH,Ward 4,0.5,42.78,1.94,1,2,99.29,
+IBADAN N.W.,Ward 6,0.52,43.82,1.92,2,2,100.0,Oniyanrin
+IBADAN N.W.,Ward 8,0.31,43.25,1.92,1,2,100.0,
+IBADAN N.E.,Ward 3,0.39,43.28,1.82,2,2,100.0,Aremo
+IBADAN NORTH,Ward 5,10.36,41.83,1.73,1,2,99.58,"Agodi GRA, Ashi, Idi Ape, Ikolaba, Kongi, New Bodija"
+IBADAN NORTH,Ward 10,3.48,41.6,1.73,0,2,86.45,"Agodi Garden, Agodi Secretariat, Old Bodija, State Secretariat"
+IBADAN S.E.,Ward 5,0.74,42.99,1.48,2,2,100.0,
+IBADAN S.W.,Ward 7,0.78,44.14,2.41,1,1,100.0,
+EGBEDA,Ward 11,7.99,43.23,2.35,1,1,99.83,"Akinfenwa, Gbagi Market, Jagun, Monatan, Olalere, Oloba"
+IBADAN N.E.,Ward11,3.4,42.99,2.18,0,1,100.0,"BCOS, Bashorun"
+IBADAN S.E.,Ward 2,0.23,43.79,2.17,1,1,100.0,"Isale Ijebu, Mapo"
+IBADAN S.W.,Ward 5,0.29,44.05,2.05,2,1,100.0,
+IBADAN S.E.,Ward 8,2.14,43.19,1.94,1,1,100.0,Odinjo
+IBADAN S.E.,Ward 4,0.32,43.12,1.64,1,1,100.0,Elekuro
+IBADAN S.W.,Ward 6,0.38,43.27,1.36,2,1,100.0,
+IBADAN S.W.,Ward 2,0.4,44.38,2.26,2,0,100.0,
+EGBEDA,Ward 6,6.85,42.85,2.19,0,0,98.94,"Isebo, Olarobo, Wakajaye"
+IBADAN NORTH,Ward 12,3.64,43.01,2.1,0,0,98.08,"Agbowo, Bodija Market"
+IBADAN NORTH,Ward 8,1.39,42.32,2.09,0,0,99.03,Sango
+EGBEDA,Ward 7,4.59,43.14,2.08,0,0,99.98,"Erunmu, Iyalode, Olode"
+IBADAN S.E.,Ward 9,0.89,43.01,1.61,1,0,100.0,
+IBADAN S.W.,Ward 8,3.32,41.54,1.39,0,0,100.0,"Dugbe, Iyaganku GRA, Oke-Bola"
+IBADAN N.W.,Ward 10,4.93,40.44,1.38,0,0,77.96,"Asoro, Eleyele, Mokola Barrack"
+IBADAN S.E.,Ward 10,1.32,42.78,1.34,0,0,100.0,"Ile Titun, Owode"
+IBADAN S.W.,Ward 3,0.31,43.19,1.33,1,0,100.0,
+IBADAN S.W.,Ward 9,2.44,42.89,1.3,1,0,100.0,"Challenge, Imalefalafia"
+IBADAN N.W.,Ward 11,3.83,40.34,1.3,0,0,72.66,"Ijokodo, NIHORT"
+IBADAN S.W.,Ward 10,1.83,42.44,1.2,1,0,99.76,Liberty Stadium
+IBADAN S.W.,Ward 12,17.67,40.31,1.11,0,0,76.44,"Alamu, Aleshinloye Market, Apataganga, IART&T, Idishin, Jericho"
+LAGELU,Ward 5,31.94,41.02,1.1,0,0,93.19,"Adeoye, Agbon, Akobo, Alarupo, Alegongo, Awero"
+ONA-ARA,Ward 8,78.6,41.35,1.07,0,0,94.86,"Adesina, Airport, Aiyetoro, Ajola, Akamo, Akanran"
+OLUYOLE,Ward 9,8.32,42.12,0.99,0,0,97.62,"Ogbere, Olurinde"
+IBADAN NORTH,Ward 11,10.68,38.97,0.98,0,0,85.93,"Polytethnic Ibadan, Samonda, Trade Fair, Trans Amusement Park, University of Ibadan"
+IBADAN S.E.,Ward 11,4.31,42.36,0.97,2,0,99.98,"AG Leventist, Bode, Idi-Arere, Molete, Odo-Oba"
+EGBEDA,Ward 5,4.85,42.09,0.8,0,0,100.0,"Ikumapayi, Ogundipe"
+IBADAN S.E.,Ward 12,4.04,42.07,0.72,0,0,100.0,"Felele, Idi Iroko"
+EGBEDA,Ward 10,36.95,41.04,0.71,0,0,91.54,"Adegbayi, Akintayo, Alakia, Aroye, Asipa, Edun"
+AKINYELE,Ward 8,27.18,38.5,0.6,0,0,60.59,"Bale, Idiroko, Jamoje, NISER, Ojo, Ojoo"
+IDO,Ward 4,51.11,39.9,0.45,0,0,88.56,"Abanla, Agelu, Apata, Apete, Awotan, Ekerin"
+IBADAN S.W.,Ward 11,13.12,41.81,0.42,0,0,95.38,"Adegbite, Adeoyo Hospital, Elewe, Elewura, NEPA, NITEL"
+IDO,Ward 1,93.02,37.17,0.41,0,0,0.01,"Elere, Onikanga"
+OLUYOLE,Ward 5,209.2,34.65,0.33,-2,0,0.95,"Aiyesan, Ajana, Akofa, Alli Oge, Ariye, Atoba"
+IDO,Ward 6,75.33,36.08,0.32,0,0,4.7,"Akore, Araromi, Ayo, Bakatari, Elesa, Jaka"
+OLUYOLE,Ward 8,10.02,40.9,0.21,0,0,95.64,
+IDO,Ward 7,35.81,39.33,0.15,0,0,89.72,"Alao, Amunigun, Atalapa, Baba Agba, Baba Ibeji, Balogun"
+LAGELU,Ward 7,2.04,39.22,0.11,0,0,53.84,
+IDO,Ward 5,183.97,37.33,-0.03,0,0,0.79,"Abimba, Adesiyan, Ajibola, Alaka, Alaraba, Batake"
+IDO,Ward 10,70.84,35.47,-0.11,0,0,27.7,"Abiona, Adesiyan, Afonja, Agbada, Akoto, Akunlepon"
+OLUYOLE,Ward 3,31.53,36.1,-0.13,-1,0,11.31,"Abanla, Abuku, Abukun, Akorodu, Alaho, Oke Olubadan"
+ONA-ARA,Ward 7,63.5,35.34,-0.18,0,0,27.98,"Abokorere, Adeitan, Adigun, Ajia, Arinokuta, Asipa"
+OLUYOLE,Ward 1,96.88,36.29,-0.23,0,0,43.7,"Abada, Adewale, Adewole, Ahoro, Aiyetoro, Ajagbega"
+LAGELU,Ward 1,31.55,37.92,-0.25,0,0,57.68,"Agoro, Alapata, Aleri, Arun, Bada, Fajo"
+IDO,Ward 9,58.22,36.98,-0.31,0,0,43.85,"Abidogun, Agaloke, Agiri, Alagba, Alaro, Anisere"
+OLUYOLE,Ward 6,79.31,32.7,-0.35,-2,0,1.75,"Adelakun, Akinbode, Apasan, Aredi, Aremu, Ayorinde"
+ONA-ARA,Ward 2,41.84,32.14,-0.37,-2,0,0.31,"Afolabi, Ajede Balogun, Alapinni, Amurire, Apasan, Babajebu"
+OLUYOLE,Ward 4,58.46,36.65,-0.47,0,0,25.68,"Ajao, Akinsipe, Aladorin, Alomaja, Ikefa, Leed City University"
+ONA-ARA,Ward 4,36.79,34.26,-0.49,-1,0,17.11,"Ajao, Ajonloku, Akanran, Akinlade, Alagba, Bale"
+OLUYOLE,Ward 2,49.28,34.05,-0.51,0,0,3.53,"Ajanla, Akilapa, Awulogun, Bankole, Daramola, Deyiola"
+OLUYOLE,Ward 10,53.0,34.52,-0.51,-1,0,31.83,"Adelakun, Adesiyan, Aiyegun, Apadi, Bale, Epo"
+EGBEDA,Ward 9,41.71,37.72,-0.87,0,0,51.86,"Adekanbi, Adekola, Adewumi, Agudu, Ajoda New Town, Ajule"
+AKINYELE,Ward 5,23.08,38.42,0.24,0,-1,70.62,"Ademu, Ajojin, Akinsola, Alade, Apapa, Are Idon"
+ONA-ARA,Ward 5,52.28,31.5,-0.16,-3,-1,0.01,"Alabi, Alaje, Awise, Balogun, Fada, Fawande"
+OLUYOLE,Ward 7,87.56,34.4,-0.3,-2,-1,17.29,"Aba Ige, Abailenla, Ajila, Amosu, Arowojede, Balogun"
+AKINYELE,Ward 9,62.75,34.96,-0.36,-1,-1,3.8,"Adekomi, Adetola, Agbonrin, Ajeja, Ajobo, Ajobo Isale"
+ONA-ARA,Ward 1,28.11,31.63,-0.37,-3,-1,0.72,"Aba Ogo, Afolabi, Aladiro, Amodu, Apapa, Araromi Aperin"
+ONA-ARA,Ward 6,78.59,32.92,-0.52,-3,-1,4.82,"Abi Iba, Akinkemi, Alabidun, Anaye, Apabiekun, Buraimoh"
+IDO,Ward 8,50.76,35.82,-0.87,0,-1,18.36,"Abata, Adeniji, Akinbiyi, Alakaso, Alape, Alowo"
+EGBEDA,Ward 3,9.06,36.91,-0.9,0,-1,26.01,"Apoku, Gidigidi, Ibiti Oye"
+EGBEDA,Ward 2,9.28,38.42,-0.94,0,-1,82.63,"Adeleye, Gbenku, Ikumapayi"
+IDO,Ward 2,81.22,35.91,-1.01,0,-1,36.54,"Aba Epo, Abigbinde, Adanla, Adeaga, Adeleye, Adetinu"
+EGBEDA,Ward 8,111.76,35.49,0.29,-1,-2,8.33,"Adeyadi, Agbo, Agunlodo, Ajiwogbo, Alaba, Alabuke"
+AKINYELE,Ward 12,41.68,35.38,0.02,-2,-2,10.21,"Abaoso, Abatan, Aberela, Abija, Adeogun, Adifa"
+IDO,Ward 3,303.37,35.62,-0.1,-2,-2,0.61,"Aba Ada, Aba Odo, Aba Oke, Abegunde, Abidogun, Adeoye"
+AKINYELE,Ward 6,41.21,36.07,-0.39,-2,-2,34.16,"Aba Otun, Abedo, Abesu, Adamaro, Adeogun, Agbirigidi"
+AKINYELE,Ward 4,20.37,32.97,-0.44,-3,-2,6.31,"Aborisa, Ajobo, Apapa Odan, Ayun, Babamogba, Idiori"
+EGBEDA,Ward 4,15.13,38.3,-0.46,0,-2,60.27,"Aiyede, Lalupon"
+EGBEDA,Ward 1,12.05,37.72,-0.69,0,-2,48.51,"Apaso, Atare, Efunwole"
+AKINYELE,Ward 1,7.35,31.52,-0.85,-3,-2,1.19,"Aiyedudu, Ekefa, Ese Oke, Ikereku, Osanyindeyi, Oyada"
+LAGELU,Ward 8,7.32,36.83,-0.85,0,-2,62.02,Edun
+AKINYELE,Ward 11,45.21,35.03,-0.86,-1,-2,25.73,"Aba Odo, Adedeji, Adeniji, Agbabu, Agborigi, Age"
+AKINYELE,Ward 7,24.09,32.23,-0.93,-3,-2,1.15,"Aba Ode, Abese, Akonko, Animasahun, Asipa, Atiti"
+AKINYELE,Ward 10,51.77,34.08,-0.98,-2,-2,21.59,"Aba Isale, Abese, Aboderin, Agbedo, Ajala, Ajibade"
+LAGELU,Ward 10,19.79,33.28,-1.01,-1,-2,3.72,"Adedokun, Aiyetoro, Gidi Gidi, Offa Igbo, Sukuru"
+ONA-ARA,Ward 3,48.69,31.12,-1.09,-3,-2,0.0,"Akinlade, Bale, Eridu, Olojuoro, Olube"
+LAGELU,Ward 4,13.86,37.32,-0.45,-2,-3,23.34,"Akinsawe, Ariku, Ile Igbon, Iyana Offa"
+AKINYELE,Ward 3,31.34,36.34,-0.81,-3,-3,57.06,"Adeoye, Aiku, Aje, Akingbile, Akingbola, Akinlegbe"
+AKINYELE,Ward 2,30.39,31.02,-1.05,-3,-3,1.15,"Adekunbi, Aiyepola, Alapepe, Alaso Osun, Atapa, Beyioku"
+LAGELU,Ward 9,34.94,36.21,-1.07,0,-3,59.69,"Aderin, Agbeju, Akoju, Alewo, Aloko, Amusan"
+LAGELU,Ward 6,13.85,34.7,-1.08,-3,-3,10.56,Lagun
+LAGELU,Ward 13,21.96,30.13,-1.28,-3,-3,0.5,"Akeke, Alatare, Alufa, Baba Isale, Dagbolu, Durogbitan"
+LAGELU,Ward 3,22.36,35.34,-1.34,-2,-3,63.52,"Abaoyo, Anilelerin, Arulogun, Ayagaga, Idi Omo, Koitilo"
+LAGELU,Ward 11,14.4,31.33,-1.46,-3,-3,0.15,"Ajipa, Alape, Kufi, Ojo Agba, Omodun"
+LAGELU,Ward 2,31.66,31.88,-1.49,-3,-3,4.48,"Apatere, Apon, Atunwonse, Balogun, Elesu, Idiogun"
+LAGELU,Ward 12,19.09,33.74,-1.59,-2,-3,52.36,"Abese, Abon, Adelokun, Agbede, Alagba, Alagbon"
+LAGELU,Ward 14,30.71,30.69,-1.6,-3,-3,5.01,"Adebayo, Agbongun, Age, Akinajo, Alade, Alakinde"

@@ -1,0 +1,80 @@
+{
+ "n_90m": 342129,
+ "r": -0.868,
+ "r2": 0.753,
+ "intercept": 45.57,
+ "slope": -20.78,
+ "r_ci95_block2km": "-0.888 to -0.842",
+ "slope_ci95_block2km": "-21.59 to -19.86",
+ "r_ci95_block5km": "-0.898 to -0.821",
+ "slope_ci95_block5km": "-22.04 to -19.11",
+ "r_ci95_block10km": "-0.908 to -0.805",
+ "slope_ci95_block10km": "-22.33 to -18.74",
+ "classwise": {
+  "Water": {
+   "n": 855,
+   "r": 0.742,
+   "slope": 4.8
+  },
+  "Trees": {
+   "n": 159247,
+   "r": -0.555,
+   "slope": -13.62
+  },
+  "Crops": {
+   "n": 2398,
+   "r": -0.613,
+   "slope": -17.64
+  },
+  "Built area": {
+   "n": 97037,
+   "r": -0.844,
+   "slope": -22.03
+  },
+  "Rangeland": {
+   "n": 53311,
+   "r": -0.604,
+   "slope": -15.65
+  }
+ },
+ "nonlinear": {
+  "linear_r2": 0.7529,
+  "quad_r2": 0.7529,
+  "quad_coef": [
+   45.52,
+   -20.54,
+   -0.28
+  ],
+  "piecewise_r2": 0.7529,
+  "piecewise_slopes": [
+   -20.78,
+   -20.78
+  ],
+  "aic": {
+   "linear": 1387898,
+   "quad": 1387895,
+   "piecewise": 1387900
+  }
+ },
+ "multiple_std": {
+  "names": [
+   "NDVI",
+   "NDBI",
+   "built_frac",
+   "elevation"
+  ],
+  "beta": [
+   -0.235,
+   0.61,
+   0.175,
+   -0.203
+  ],
+  "r2": 0.868,
+  "vif": [
+   7.47,
+   5.19,
+   2.41,
+   1.08
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "rect_pixels_valid_pct": 99.87,
+ "n_clear_in_rect": {
+  "min": 0.0,
+  "p5": 2.0,
+  "median": 2.0,
+  "max": 4.0
+ },
+ "n_clear_hist": {
+  "0": 0.13,
+  "1": 1.4,
+  "2": 52.0,
+  "3": 40.53,
+  "4": 5.94
+ },
+ "st_unc_K": {
+  "p5": 2.05,
+  "median": 2.21,
+  "p95": 2.45
+ },
+ "lst_rect": {
+  "mean": 36.35,
+  "median": 35.94,
+  "sd": 3.79,
+  "min": 28.16,
+  "p5": 30.75,
+  "p95": 43.02,
+  "max": 48.82,
+  "n": 2382193
+ },
+ "ndvi_rect": {
+  "p1": 0.13,
+  "p5": 0.171,
+  "median": 0.472,
+  "p99": 0.729,
+  "pct_below_0_1": 0.03,
+  "pct_below_0": 0.0
+ },
+ "ndvi_water_median": 0.292,
+ "ndvi_built_io_pct": {
+  "p5": 0.142,
+  "p50": 0.276,
+  "p95": 0.499
+ },
+ "r_emis_ndvi": 0.547,
+ "single_dates_vs_composite": {
+  "2024-12-08": {
+   "cover_pct": 98.7,
+   "r_with_composite": 0.991,
+   "mean": 36.32
+  },
+  "2025-01-09": {
+   "cover_pct": 99.2,
+   "r_with_composite": 0.987,
+   "mean": 36.63
+  }
+ }
+}

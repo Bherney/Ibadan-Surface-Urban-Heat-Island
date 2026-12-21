@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Characterising Surface Urban Heat Island in Ibadan, Nigeria: code, derived data and figures (revised analysis)"
+type: software
+authors:
+  - family-names: Odeleye
+    given-names: Opeoluwa
+    affiliation: Federal University of Lafia
+  - family-names: Waheeb
+    given-names: Temitope Benedict
+    affiliation: University of Ibadan
+  - family-names: Adeyefa
+    given-names: Adewale
+    affiliation: University of Ibadan
+version: 2.0.0
+license: MIT
+repository-code: "https://github.com/Bherney/Ibadan-Surface-Urban-Heat-Island"
+keywords: [urban heat island, land surface temperature, Landsat, Getis-Ord Gi*, Ibadan, Nigeria]

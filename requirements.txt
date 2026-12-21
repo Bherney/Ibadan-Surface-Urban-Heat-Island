@@ -1,0 +1,17 @@
+# Python 3.12
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+rasterio==1.5.2
+geopandas==1.2.1
+shapely==2.2.0
+pyproj==3.8.0
+pystac-client==0.9.1
+planetary-computer==1.0.0
+matplotlib==3.11.2
+statsmodels==0.15.0
+libpysal==4.15.1
+esda==2.10.0
+spreg==1.9.2
+# Optional: arcpy (ArcGIS Pro) for scripts/12 and 13 (cross-check of Gi* and ward-level Gi*);
+# QGIS 4.2 for qgis/*.py (map layouts, run from the QGIS Python console).

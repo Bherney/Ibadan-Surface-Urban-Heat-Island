@@ -1,48 +1,62 @@
-# Surface Urban Heat Island of Ibadan, Nigeria (2025)
+# Surface Urban Heat Island of Ibadan, Nigeria (revised analysis, 2024/25 dry season)
 
-Manuscript, figures, data, and analysis code for a single-year study characterising the surface urban heat island (SUHI) of Ibadan, Nigeria, using Landsat thermal remote sensing.
+Code, derived data and figures for the revised manuscript **"Characterising Surface Urban Heat Island in Ibadan, Nigeria: Hot-Spot Clustering and Relationships With Vegetation and Land Cover"** (Odeleye, Waheeb and Adeyefa; Discover Geoscience, under revision).
 
-The study retrieves land surface temperature (LST), maps the heat island and its intensity, quantifies the relationship between temperature and vegetation, identifies statistically significant heat clusters, and summarises temperature by land cover class.
+The analysis was repeated in full in response to peer review. The files from the original submission (Google Earth Engine and ArcGIS Pro workflow) are kept in `archive/v1_original_submission/`.
 
-## Key findings
+## Key findings (revised analysis)
 
-- Mean LST across the study area was 35.03 degrees C (range 27.84 to 47.60).
-- The urban core averaged 39.77 degrees C against 34.73 degrees C for the rural ring, a SUHI intensity of 5.04 degrees C.
-- LST and NDVI were strongly negatively correlated (r = -0.93, R2 = 0.86), with LST = 43.8 - 18.7 x NDVI.
-- Statistically significant heat clustering (Getis-Ord Gi*) covered 25.1 percent of the study area, dominated by a high-confidence hot core of about 345 square kilometres.
-- Mean LST by land cover ranked built-up (39.35) and bare land (38.12) warmest, and vegetation (33.60) and water (31.76) coolest.
+- Dry-season composite: 9 Landsat 8/9 Collection 2 Level 2 scenes, 1 December 2024 to 28 February 2025, overpass about 11:03 local time; 98.5% of pixels have two or more clear observations.
+- Mean land surface temperature (LST) over the 2,771 km² study area was 35.8 °C (5th to 95th percentile 30.5 to 42.7 °C).
+- SUHI intensity was **4.70 °C** (95% block-bootstrap CI 4.47 to 4.94 °C): urban extent (Impact Observatory 2023 built-up, 820 km²) 39.67 °C, equal-area elevation-matched rural reference 34.97 °C. Across 13 alternative urban–rural definitions it ranged from 4.14 to 5.56 °C.
+- LST and NDVI were strongly negatively correlated at 90 m (r = −0.87, 95% CI −0.90 to −0.82), but within land-cover classes r was −0.56 to −0.84, and in a spatial error model with NDBI the NDVI coefficient fell from −18.4 to −2.6 °C per unit.
+- Mean LST by land cover: built area 39.9 °C, crops 38.2 °C, rangeland 36.9 °C, trees 32.9 °C, water 30.2 °C.
+- Getis–Ord Gi* (90 m cells, 3 × 3 neighbourhood, FDR-corrected): 25.1% of the study area is a hot spot (18.1% at 99% confidence), 29.2% a cold spot.
+- After adjusting LST for NDVI, NDBI, built-up fraction and elevation, six inner-city wards (containing Yeosa, Bere, Oja Igbo, Oranyan and Yemetu) remain hot spots at 99% confidence.
 
 ## Repository structure
 
 ```
-figures/      All figures used in the manuscript, plus the methodology flowchart and dataset panel
-data/         Result tables as CSV (SUHI, hot-spot distribution and area share)
-code/         Analysis code: Earth Engine export and ArcPy/ArcGIS Pro notebook
-docs/         Supporting documentation and guides
+scripts/    Python processing chain, run in numbered order from the repository root
+qgis/       QGIS 4.2 map layout scripts (Figure 1 and all thematic maps) and the Nigeria inset layers
+data/       Derived rasters (30 m composite and 90 m analysis grids, Gi* results) and vector layers (ibadan.gpkg)
+out/        Result tables (CSV) and summary statistics (JSON) used in the manuscript
+figures/    Figure 1, thematic maps (figures/maps) and charts (figures/charts) as 300 dpi PNG
+archive/    Files from the original submission
 ```
 
-## Methods in brief
+## Workflow
 
-Data were prepared in Google Earth Engine and analysed in ArcGIS Pro using ArcPy. LST and NDVI were derived from Landsat 8 and 9 Collection 2 Level 2 data for the 2025 dry season, assembled as a cloud-masked median composite. A four-class land cover map (water, built-up, vegetation, bare land) was produced by supervised Random Forest classification of Landsat imagery in Earth Engine. The heat island was measured as an urban-minus-rural difference and along urban-to-rural transects; hot spots were identified with the Getis-Ord Gi* statistic. All outputs are in WGS 84 / UTM Zone 31N (EPSG:32631).
+| Script | Step |
+|---|---|
+| `01_query_scenes.py` | Query Landsat 8/9 C2 L2 scenes (WRS-2 path 191) from the Microsoft Planetary Computer STAC |
+| `02_composite.py` | QA_PIXEL, QA_RADSAT and ST_QA (> 3 K) masking; scaling; median composites of LST, NDVI, NDBI and emissivity |
+| `03_reference_layers.py` | Impact Observatory 2023 land cover, ESA WorldCover 2021, Copernicus DEM GLO-30 |
+| `04_vectors.py` | Ward, LGA and settlement layers into `data/vector/ibadan.gpkg` |
+| `05_suhi.py` | Urban extent, equal-area rural ring with ±50 m elevation filter, SUHI with block bootstrap, 13 sensitivity definitions |
+| `06_quality.py` | Clear observations per pixel, per-date coverage, retrieval uncertainty |
+| `07_prepare_90m.py` | 3 × 3 aggregation to the 90 m analysis grid; land-cover fractions |
+| `08_landcover_ndvi.py` | LST–NDVI correlation and regression with block-bootstrap CIs; LST by land-cover class |
+| `09_spatial_regression.py` | Multiple regression and spatial error models (270 m) |
+| `10a_residual.py`, `10_hotspots.py` | Residual (surface-adjusted) LST; Gi* with FDR, incremental spatial autocorrelation and sensitivity runs (`python scripts/10_hotspots.py` and `... resid`) |
+| `11_ward_stats.py`, `12_arcgis_hotspots.py`, `13_wards_names_transects.py` | Ward statistics; ArcGIS Pro cross-check and ward-level Gi* (needs arcpy); transects |
+| `14_map_layers.py`, `14b_map_rasters.py` | Layers for the QGIS maps |
+| `18_charts_single.py` | Charts |
+| `qgis/fig1_ibadan.py`, `qgis/maps_ibadan.py` | Map layouts; run in the QGIS Python console after setting `FIG1_SCRIPT` / `MAPS_SCRIPT` to the script path |
 
-See `figures/Methodology_Flowchart.png` for the full workflow at a glance.
-
-## Data
-
-The `data/` folder holds the derived result tables. See `data/DATA_DICTIONARY.md` for column descriptions. Raw satellite imagery is not included; it is openly available from the United States Geological Survey and Google Earth Engine.
+Install the Python dependencies with `pip install -r requirements.txt` (Python 3.12). Ward and LGA boundary shapefiles (GRID3 Nigeria) are not redistributed; the derived layers are in `data/vector/ibadan.gpkg`. Raw Landsat scenes are not included; `data/items.json` lists the STAC items used, and the scenes are openly available from the USGS and the Microsoft Planetary Computer. All rasters are in WGS 84 / UTM zone 31N (EPSG:32631); LST is in °C.
 
 ## Author
 
 Temitope Benedict Waheeb, GIS and GeoAI Consultant
 2026 Esri Young Scholars Award winner (Nigeria)
 Email: waheebtemitope@gmail.com
-
 ## License
 
-Code is released under the MIT License (see `LICENSE`). The manuscript text and figures are shared for reference and are not licensed for reuse without permission.
+Code is released under the MIT License (see `LICENSE`).
 
 ## Citation
 
-If you refer to this work, please cite the manuscript:
+Please cite the archived release of this repository (see `CITATION.cff`; DOI on Zenodo) and the article:
 
-Waheeb, T., Odeleye, O., and Adeyefa, A. (2025). Characterising the surface urban heat island of Ibadan, Nigeria: land surface temperature, vegetation control, and hot-spot clustering from Landsat thermal data. Manuscript.
+Odeleye, O., Waheeb, T., and Adeyefa, A. Characterising Surface Urban Heat Island in Ibadan, Nigeria: Hot-Spot Clustering and Relationships With Vegetation and Land Cover. Discover Geoscience (under revision).
