@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25481516.svg)](https://doi.org/10.5281/zenodo.25481516)
 
-Code, derived data and figures for the revised manuscript **"Characterising Surface Urban Heat Island in Ibadan, Nigeria: Hot-Spot Clustering and Relationships With Vegetation and Land Cover"** (Odeleye, Waheeb and Adeyefa; Discover Geoscience, under revision).
+Code, derived data and figures for the revised manuscript **"Characterising the Surface Urban Heat Island and Thermal Hot Spots of Ibadan in Nigeria and Their Relationships With Vegetation and Land Cover"** (Odeleye, Waheeb and Adeyefa; Discover Geoscience, under revision).
 
 The analysis was repeated in full in response to peer review. The files from the original submission (Google Earth Engine and ArcGIS Pro workflow) are kept in `archive/v1_original_submission/`.
 
@@ -61,7 +61,7 @@ Code is released under the MIT License (see `LICENSE`).
 
 Please cite the archived release of this repository and the article:
 
-Odeleye, O., Waheeb, T. B., and Adeyefa, A. (2026). Characterising Surface Urban Heat Island in Ibadan, Nigeria: code, derived data and figures (revised analysis) (v2.0.0). Zenodo. https://doi.org/10.5281/zenodo.25481516
+Odeleye, O., Waheeb, T. B., and Adeyefa, A. (2026). Characterising the Surface Urban Heat Island and Thermal Hot Spots of Ibadan in Nigeria and Their Relationships With Vegetation and Land Cover: code, derived data and figures (revised analysis) (v2.0.0). Zenodo. https://doi.org/10.5281/zenodo.25481516
 
 
-Odeleye, O., Waheeb, T., and Adeyefa, A. Characterising Surface Urban Heat Island in Ibadan, Nigeria: Hot-Spot Clustering and Relationships With Vegetation and Land Cover. Discover Geoscience (under revision).
+Odeleye, O., Waheeb, T., and Adeyefa, A. Characterising the Surface Urban Heat Island and Thermal Hot Spots of Ibadan in Nigeria and Their Relationships With Vegetation and Land Cover. Discover Geoscience (under revision).
